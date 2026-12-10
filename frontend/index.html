@@ -1,20 +1,33 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>FocusFlow</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230A5C5A'/><path fill='%23F4FAF9' d='M11 8h10v3h-6.6v3.2H20V17h-5.6V24H11V8z'/></svg>">
-    <script>
-        window.location.href = localStorage.getItem("access_token") ? "dashboard.html" : "login.html";
-    </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8f6f0">
+  <title>FocusFlow</title>
+  <link rel="icon" href="assets/identity.svg">
+  <link rel="stylesheet" href="interface.css">
 </head>
-
-<body>
-    <noscript>
-        <p style="padding:24px;font-family:sans-serif">FocusFlow needs JavaScript turned on.</p>
-    </noscript>
+<body data-page="index">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><a class="wordmark" href="index.html"><img src="assets/identity.svg" alt="" width="32" height="32">FocusFlow</a><a class="plain" href="login.html">Sign in</a></header>
+  <main id="main" class="cover">
+    <div class="cover-copy">
+      <h1>Your project workspace.</h1>
+      <p>Organize projects and track tasks.</p>
+      <a class="primary" href="register.html">Create account</a>
+    </div>
+    <section class="sample" aria-labelledby="sample-title">
+      <header><div><small>Sample project</small><h2 id="sample-title">Website refresh</h2></div>
+        <output aria-live="polite">1 of 3 done</output></header>
+      <progress aria-label="Project completion" value="1" max="3"></progress>
+      <ul class="rows">
+        <li><label class="task-label"><input type="checkbox" checked><span>Outline pages</span></label></li>
+        <li><label class="task-label"><input type="checkbox"><span>Update homepage copy</span></label></li>
+        <li><label class="task-label"><input type="checkbox"><span>Review mobile layout</span></label></li>
+      </ul>
+    </section>
+  </main>
+  <script type="module" src="entry.js"></script>
 </body>
-
 </html>
